@@ -1,0 +1,19 @@
+{
+  "name": "trustcart",
+  "version": "1.0.0",
+  "description": "AI shopping with a safety check and manager approval before every PayPal payment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "add-user": "node scripts/add-user.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "pdfkit": "^0.15.0"
+  }
+}
